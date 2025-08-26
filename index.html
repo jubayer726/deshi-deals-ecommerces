@@ -52,10 +52,10 @@
                             </figure>
                             <div class="card-body text-center">
                                 ⭐⭐⭐⭐⭐
-                                <h2 class="text-center font-semibold text-xl">K. Accessories</h2>
-                                <p class="text-gray-600">39.00 TK</p>
+                                <h2 id="card-title1" class="text-center font-semibold text-xl">K. Accessories</h2>
+                                <p class="text-gray-600"><span id="card-price1">39.00</span> TK</p>
                                 <div class="card-actions justify-center">
-                                    <button class="btn bg-pink-500 text-white btn-block">Add to Cart</button>
+                                    <button id="card-btn1" class="btn bg-pink-500 text-white btn-block">Add to Cart</button>
                                 </div>
                             </div>
                         </div>
@@ -202,12 +202,12 @@
                         </div>
                     </div>
 
-                    <div class="card-box bg-white mt-10 p-7">
-                        <h1 class="font-bold">Cart</h1>
-                        <div id="cart-contrainer">
+                    <div class="card-box bg-white mt-10 p-7">                          
+                        <div id="cart-contrainer" class="m-5">
+                            
                             <h1 class="text-xl">Total Price: <span id="total-price">0.00</span>TK</h1>
                             <h1 class="text-xl">Discount: <span id="discount">0.00</span>TK</h1>
-                            <h1 class="text-xl">Total: <span id="grad-total-price">0.00</span>TK</h1>
+                            <h1 class="text-xl pb-3">Total: <span id="grad-total-price">0.00</span>TK</h1>
                             <button class="btn bg-pink-500 text-white btn-block">Make Purchase</button>
                         </div>
                     </div>
@@ -215,5 +215,6 @@
             </section>
         </div>
     </main>
+    <script src="./JavaScript/script.js"></script>
 </body>
 </html>
